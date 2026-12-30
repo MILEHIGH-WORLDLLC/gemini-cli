@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
 
       - name: 'Set up Node.js'
-        uses: 'actions/setup-node@820762786026740c76f36085b0efc47a31fe5020'
+        uses: 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         with:
           node-version: '20'
 
@@ -45,7 +45,7 @@ jobs:
           echo "date=$(date +'%Y-%m-%d')" >> "$GITHUB_OUTPUT"
 
       - name: 'Create Pull Request with Audit Results'
-        uses: 'peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1'
+        uses: 'peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1'
         with:
           token: '${{ secrets.GEMINI_CLI_ROBOT_GITHUB_PAT }}'
           commit-message: 'docs: weekly audit results for ${{ github.run_id }}'
